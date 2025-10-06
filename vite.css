@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================= */
+/* Global Styles */
+/* ============================= */
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f9fafb; /* light background */
+  color: #111827; /* dark text */
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 600;
+}
+
+/* ============================= */
+/* Example Custom Utilities */
+/* ============================= */
+
+/* Button example */
+.btn-primary {
+  @apply bg-primary-600 text-white px-4 py-2 rounded-lg shadow hover:bg-primary-700 transition;
+}
+
+/* Hero section example */
+.hero {
+  @apply flex flex-col items-center justify-center text-center py-20 bg-gradient-to-r from-primary-600 to-accent-500 text-white;
+}
+
+/* Card example */
+.card {
+  @apply bg-white shadow-professional rounded-2xl p-6 transition hover:shadow-professional-lg;
+}
